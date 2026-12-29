@@ -156,7 +156,7 @@ export default function Home() {
 			</div>
 			<footer className="text-center py-5 bg-white/60 w-full border-t border-border text-xs text-muted-foreground">
 				Made by 
-				<Link href="https://devmjn.com" className='underline font-semibold ml-1'>MJN</Link>
+				<Link href="https://mnajafi.com" className='underline font-semibold ml-1'>MJN</Link>
 			</footer>
 		</>
 	);
